@@ -1,0 +1,29 @@
+# Core
+numpy
+pandas
+scikit-learn
+
+# Deep Learning 
+tensorflow
+
+# NLP Processing
+nltk
+regex
+beautifulsoup4
+
+# Transformers
+transformers
+datasets
+evaluate
+sentencepiece
+tokenizers
+
+# Visualization
+matplotlib
+seaborn
+wordcloud
+
+# Utilities
+tqdm
+joblib
+scipy
